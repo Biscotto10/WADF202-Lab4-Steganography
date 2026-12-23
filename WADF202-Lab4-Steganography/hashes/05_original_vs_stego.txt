@@ -1,0 +1,7 @@
+# Part E comparison (screenshot E_01)
+# size: both files are 9277494 bytes
+6508bebb94bd8ec0833b9f85580cda4261d89632ddc89e7f9f7093b5e653c4db  tower_original_image_for_lab.bmp
+847e6efd8b858d069e7f126744fd0e1531f0a3d2f5d0ddf590315c6b38de9c2c  tower_stego_lab4.bmp
+# xxd -l 64 of both files: identical first 64 bytes (BMP header, 54 bytes, plus a few
+# pixel bytes not touched by this embedding)
+# strings tower_stego_lab4.bmp | grep -iE "secret|password|steghide": no output, nothing found

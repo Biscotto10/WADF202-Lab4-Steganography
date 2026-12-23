@@ -1,0 +1,13 @@
+# Part F, stegseek_result.txt (screenshot F_02)
+StegSeek 0.6 - https://github.com/RickdeJager/StegSeek
+
+[i] Found passphrase: "1234"
+[i] Original filename: "secret.txt".
+[i] Extracting to "tower_stego_lab4.bmp.out".
+
+# Part G, my_stegseek_result.txt (screenshot G_04)
+StegSeek 0.6 - https://github.com/RickdeJager/StegSeek
+
+[i] Found passphrase: "admin"
+[i] Original filename: "Brisco_Fokemg_hidden_note.txt".
+[i] Extracting to "my_stego_image.bmp.out".

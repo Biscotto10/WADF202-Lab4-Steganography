@@ -1,0 +1,2 @@
+# my_stego_image.bmp, 9277494 bytes, password "admin" (screenshot G_02, G_03)
+a7bad9819ee40817189a2c8ca64d66a7898c328359cf8eaed0c91c43a6b6d544  my_stego_image.bmp

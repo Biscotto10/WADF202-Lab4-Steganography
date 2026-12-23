@@ -1,0 +1,13 @@
+# Part F, lab4_wordlist.txt (screenshot F_01)
+0000
+1234
+password
+admin
+qwerty
+
+# Part G, my_wordlist.txt (screenshot G_04)
+0000
+1234
+password
+admin
+qwerty

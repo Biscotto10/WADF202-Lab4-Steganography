@@ -1,0 +1,3 @@
+# tower_original_image_for_lab.bmp, 9277494 bytes (screenshot A_02)
+# PC bitmap, Windows 3.x format, 1365 x 2265, 24 bit, bits offset 54
+6508bebb94bd8ec0833b9f85580cda4261d89632ddc89e7f9f7093b5e653c4db  tower_original_image_for_lab.bmp

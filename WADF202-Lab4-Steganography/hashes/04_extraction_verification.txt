@@ -1,0 +1,4 @@
+# Part D: secret.txt vs extracted/extracted_secret.txt (screenshot D_01)
+0e885913b77e4188a76ec4c1a90f72121b547fba12fa006e02662efd4e78065f  secret.txt
+0e885913b77e4188a76ec4c1a90f72121b547fba12fa006e02662efd4e78065f  extracted/extracted_secret.txt
+# diff: no output -> identical

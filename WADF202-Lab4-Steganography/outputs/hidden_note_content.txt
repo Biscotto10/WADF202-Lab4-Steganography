@@ -1,0 +1,26 @@
+# Content of ~/WADF202-Lab4/partG/Brisco_Fokemg_hidden_note.txt (screenshot G_01)
+Full Name: Brisco Elias FOKEMG-YALIE
+Registration Number: 2026/FCDF/16853
+Date: 23/12/2026
+
+Hidden Note: This file was created on my personal computer, inside a virtual
+machine, as the independent task for the WADF202 steganography lab (Part G).
+
+What is steganography and why it matters in digital forensics:
+Steganography is the practice of hiding the existence of information inside
+another, ordinary-looking file, such as an image, instead of just making the
+content unreadable like encryption does. In this lab, Steghide hides a text
+file inside a BMP image by changing the least significant bits (LSB) of some
+pixels, a change so small that the picture still looks the same to the eye,
+even though the file's content and hash are different.
+
+This matters in digital forensics because a suspect file can carry hidden
+evidence, messages, or stolen data without showing any visible sign of it.
+An examiner who only looks at a file's visible content, its file type, or a
+quick visual check can miss what is hidden inside. This is why forensic
+analysis also includes hash comparison, hex inspection with tools like xxd,
+and dedicated steganography tools such as Steghide and StegSeek, which can
+detect hidden content and, in some cases, recover the password protecting it.
+
+Statement: I confirm that this file was created for the ICDFA lab, as my own
+independent steganography exercise.

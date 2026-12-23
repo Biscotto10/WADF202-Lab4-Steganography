@@ -1,0 +1,4 @@
+# Part G verification: note vs extracted/my_extracted_note.txt (screenshot G_03)
+a0e686e584558917c9c5a4499f89dd1012ee4a433bbad06ef562cabf3afb3206  Brisco_Fokemg_hidden_note.txt
+a0e686e584558917c9c5a4499f89dd1012ee4a433bbad06ef562cabf3afb3206  extracted/my_extracted_note.txt
+# diff: no output -> identical
